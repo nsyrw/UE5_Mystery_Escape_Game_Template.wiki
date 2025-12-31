@@ -29,7 +29,19 @@ https://github.com/HANON-games/Shiden/wiki
 <br>cubeのスタティックメッシュとマテリアルを変更する
 <br><img width="1236" height="698" alt="image" src="https://github.com/user-attachments/assets/24a0fc56-5916-4302-906f-2f491c84732e" />
 <br>作成したプレイヤーが入力した値が正しいことを受け取る変数とシナリオをデフォルトにセットする
-<img width="1580" height="726" alt="image" src="https://github.com/user-attachments/assets/89f6bcde-8dd8-41e7-be75-dc1c01127ac9" />
+<br><img width="1580" height="726" alt="image" src="https://github.com/user-attachments/assets/89f6bcde-8dd8-41e7-be75-dc1c01127ac9" />
+
+# プレイヤーが近づくと取得できるアイテム
+<br>shiden変数でプレイヤーがアイテムに近づいたことを受け取る変数を作成する
+<br><img width="333" height="224" alt="image" src="https://github.com/user-attachments/assets/1b592377-a725-4966-b84d-0a68bd27b7f6" />
+<br><img width="1418" height="56" alt="image" src="https://github.com/user-attachments/assets/40a35eb5-fe1c-4b2f-b1c4-5ca1ca8fe122" />
+<img width="1345" height="45" alt="image" src="https://github.com/user-attachments/assets/0fb963c2-1fca-4301-8aae-ee093e19d481" />
+<br>sakeをコピーする
+<br><img width="1625" height="474" alt="image" src="https://github.com/user-attachments/assets/b3f46517-c9bd-4d65-afec-011a998cb353" />
+<br>プレイヤーがアイテムに近づいたことを受け取る変数をデフォルトにセットする
+<br><img width="1289" height="504" alt="image" src="https://github.com/user-attachments/assets/b42d4a63-5d9f-4b3a-a730-a087dbde101a" />
+<br>cubeのスタティックメッシュとマテリアルを変更できる
+<br><img width="1301" height="775" alt="image" src="https://github.com/user-attachments/assets/20d56c02-0645-40cd-b485-f15f5999f464" />
 
 
 
